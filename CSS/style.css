@@ -1,0 +1,535 @@
+* {
+  margin: 0px;
+  font-family:
+    "Inter", ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji",
+    "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-size: 16px;
+  line-height: 33px;
+  color: oklch(0.446 0.03 256.802);
+}
+
+span,
+a {
+  display: inline-block;
+}
+
+img {
+  width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+h2 {
+  color: oklch(0.21 0.034 264.665);
+  font-weight: 700;
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.clr {
+  clear: both;
+}
+
+ul {
+  list-style: none;
+  padding: 0px;
+}
+
+/* Start hero section */
+
+#hero-section .container {
+  margin-inline: auto;
+  margin-top: 50px;
+}
+
+.hero-content {
+  float: left;
+  width: 40%;
+  margin-left: 100px;
+  margin-top: 30px;
+}
+
+.hero-image {
+  float: right;
+  width: 40%;
+  margin-top: 45px;
+  margin-right: 55px;
+}
+
+.hero-image img {
+  border-radius: 20px;
+  width: 385px;
+}
+
+.hero-content h1 {
+  font-size: 60px;
+  font-weight: 700;
+  line-height: 75px;
+  color: oklch(0.21 0.034 264.665);
+}
+
+.hero-content p {
+  padding-block: 30px;
+  font-size: 20px;
+}
+
+div.hero-section div.container a {
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.button-1 {
+  color: white;
+  background-color: black;
+  padding-inline: 35px;
+  padding-block: 15px;
+  margin-right: 10px;
+  border-radius: 8px;
+}
+
+.button-2 {
+  border: 2px solid #d1d5dc;
+  padding-block: 13px;
+  padding-inline: 30px;
+  border-radius: 8px;
+}
+
+/* End hero section */
+
+/* Start why choose us section */
+#why-choose-us .container {
+  margin-top: 150px;
+  margin-inline: auto;
+}
+
+#why-choose-us .title {
+  text-align: center;
+}
+
+#why-choose-us .title p {
+  font-size: 20px;
+  margin-bottom: 30px;
+}
+
+.benefit-cards {
+  width: fit-content;
+  margin: 0 auto;
+}
+
+.benefit-cards .cards {
+  float: left;
+  width: 350px;
+  height: 220px;
+  text-align: center;
+  border-radius: 15px;
+  padding-block: 10px;
+  margin-bottom: 70px;
+}
+
+.equipment {
+  background-color: #dbeafe;
+  border: 1px solid #bedbff;
+  position: relative;
+}
+
+.trainers {
+  background-color: #d0fae5;
+  border: 1px solid #a4f4cf;
+  margin-inline: 30px;
+  position: relative;
+}
+
+.hours {
+  padding-bottom: 32px;
+  background-color: #f3e8ff;
+  border: 1px solid #e9d4ff;
+  position: relative;
+}
+
+.benefit-cards .cards h4 {
+  color: oklch(0.21 0.034 264.665);
+  margin-top: 20px;
+  margin-bottom: 10px;
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.benefit-cards .cards p {
+  font-size: 14px;
+  line-height: 23px;
+  text-align: center;
+}
+
+.box {
+  margin: 10px auto;
+  width: fit-content;
+}
+
+.outer {
+  width: 50px;
+  height: 50px;
+  border-radius: 8px;
+  position: relative;
+}
+
+.blue {
+  background-color: #155dfc;
+}
+
+.green {
+  background-color: #009966;
+}
+
+.purple {
+  background-color: #9810fa;
+}
+
+.inner {
+  background-color: #ffffff;
+  width: 25px;
+  height: 25px;
+  position: absolute;
+  top: 12.5px;
+  left: 12.5px;
+  float: left;
+}
+
+.one {
+  border-radius: 8px;
+}
+
+.two {
+  border-radius: 50%;
+}
+
+.three {
+  border-radius: 5px;
+}
+
+.more-benefits {
+  width: fit-content;
+  margin: 0 auto;
+}
+
+.more-benefits .image {
+  float: left;
+}
+
+.more-benefits .image img {
+  border-radius: 20px;
+  width: 550px;
+}
+
+.more-benefits .content {
+  float: right;
+  margin-left: 50px;
+  margin-top: 5px;
+}
+
+.service {
+  border-left: 4px solid black;
+  padding-left: 20px;
+  margin-bottom: 8px;
+}
+
+.more-benefits .content h3 {
+  color: oklch(0.21 0.034 264.665);
+  font-size: 30px;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.more-benefits .content h4 {
+  color: oklch(0.21 0.034 264.665);
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 9px;
+}
+
+/* End why choose us section */
+
+/* Start testimonials */
+
+#testimonials .container {
+  margin-top: 120px;
+  margin-inline: auto;
+}
+
+#testimonials .title {
+  text-align: center;
+}
+
+#testimonials .title p {
+  font-size: 20px;
+  margin-bottom: 30px;
+}
+
+.reviews .cards img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+}
+
+.reviews .cards .image {
+  float: left;
+  margin-left: 35px;
+  margin-top: 15px;
+}
+
+.reviews .cards .name {
+  float: right;
+  margin-right: 65px;
+  margin-top: 15px;
+}
+
+.reviews {
+  width: fit-content;
+  margin: 0 auto;
+}
+
+.reviews .cards {
+  float: left;
+  width: 350px;
+  height: 250px;
+  border-radius: 10px;
+  padding-block: 10px;
+  margin-bottom: 70px;
+}
+
+.david {
+  background-color: #eff6ff;
+  border: 1px solid #bedbff;
+}
+
+.mike {
+  background-color: #ecfdf5;
+  border: 1px solid #a4f4cf;
+  margin-inline: 30px;
+}
+
+.james {
+  background-color: #f3e8ff;
+  border: 1px solid #e9d4ff;
+}
+
+.reviews .cards .name h4 {
+  color: oklch(0.21 0.034 264.665);
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0px;
+}
+
+.reviews .cards .name p {
+  color: oklch(0.373 0.034 259.733);
+}
+
+blockquote {
+  padding-inline: 30px;
+  padding-block: 10px;
+}
+
+.statistics {
+  width: fit-content;
+  margin: 0 auto;
+  background-color: #f1f5f9;
+  border: 2px solid #e2e8f0;
+  border-radius: 10px;
+}
+
+.number {
+  float: left;
+  text-align: center;
+  padding-inline: 83px;
+  padding-block: 45px;
+}
+
+.number h3 {
+  color: rgb(0, 0, 0);
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+/* End testimonials */
+
+/* Start membership form */
+
+#membership-form .container {
+  margin-top: 150px;
+  margin-inline: auto;
+}
+
+#membership-form .title {
+  text-align: center;
+}
+
+#membership-form .title p {
+  font-size: 20px;
+  margin-bottom: 30px;
+}
+
+form {
+  background-color: #f9fafb;
+  border-radius: 20px;
+  width: 1000px;
+  margin: 0 auto;
+}
+
+input,
+textarea {
+  border: 1px solid #d1d5dc;
+  border-radius: 8px;
+  height: 50px;
+  padding-left: 25px;
+  width: 850px;
+  margin-bottom: 20px;
+  margin-top: 10px;
+  font-size: 18px;
+}
+
+select {
+  border: 1px solid #d1d5dc;
+  border-radius: 8px;
+  height: 50px;
+  padding-left: 25px;
+  width: 880px;
+  margin-bottom: 20px;
+  margin-top: 10px;
+  color: rgb(0, 0, 0);
+  font-size: 18px;
+}
+
+label {
+  font-size: 18px;
+  font-weight: 500;
+  color: oklch(0.373 0.034 259.733);
+}
+
+.form-group {
+  width: fit-content;
+  margin: 0 auto;
+}
+
+.form-group input {
+  width: 400px;
+}
+
+.form-group .name {
+  float: left;
+  margin-inline: 10px;
+  margin-top: 50px;
+}
+
+.email,
+.phone,
+.membership,
+.fitness-goals {
+  margin-inline: 60px;
+}
+
+form button {
+  color: white;
+  background-color: #000000;
+  font-size: 20px;
+  font-weight: 500;
+  width: 880px;
+  height: 60px;
+  border-radius: 10px;
+  border: solid;
+  margin-inline: 60px;
+}
+
+form p {
+  font-size: 14px;
+  color: oklch(0.446 0.03 256.802);
+  margin-inline: auto;
+  padding-bottom: 40px;
+  padding-top: 20px;
+  text-align: center;
+}
+
+/* End membership form */
+
+/* Start footer */
+
+#footer {
+  margin-top: 150px;
+  background-color: #101828;
+  padding: 50px;
+}
+
+#footer .items {
+  width: 90%;
+  margin: auto;
+  padding-bottom: 80px;
+  border-bottom: 0.2px solid oklch(0.707 0.022 261.325);
+}
+
+#footer .items .col {
+  width: 30%;
+  float: left;
+}
+.col ul {
+  font-weight: 500;
+}
+
+.fitcore ul li {
+  display: inline-block;
+  margin: 20px;
+}
+
+.fitcore {
+  margin-right: 100px;
+}
+
+.col h2 {
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.col h3 {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.col h4 {
+  font-weight: 500;
+}
+
+.col h2,
+h3,
+h4 {
+  color: rgb(255, 255, 255);
+}
+
+.col p,
+a,
+li {
+  color: oklch(0.707 0.022 261.325);
+}
+
+.copy ul li {
+  display: inline-block;
+  margin-top: 30px;
+  margin-left: 17px;
+}
+
+.copyright {
+  font-size: 14px;
+  color: oklch(0.551 0.027 264.364);
+  width: fit-content;
+  /* padding-bottom: 80px; */
+}
+
+.copy {
+  float: left;
+  padding-bottom: 80px;
+}
+
+.copyright .text {
+  margin: 30px 430px 60px 60px;
+}
